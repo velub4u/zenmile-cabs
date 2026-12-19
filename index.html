@@ -4,59 +4,233 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zenmile Cabs | Los Angeles Airport &amp; Hotel Rides</title>
-<meta name="description" content="Zenmile Cabs helps you book reliable, pre-scheduled rides in Los Angeles: LAX, BUR and LGB airport transfers, hotel and cruise-port rides, with licensed local car services.">
+<meta name="description" content="Pre-booked, stress-free rides in Los Angeles: LAX, BUR and LGB airport transfers, hotel and cruise-port rides with licensed local chauffeurs. Free quote in minutes.">
+<meta property="og:title" content="Zenmile Cabs | Calm rides to and from LAX">
+<meta property="og:description" content="Pre-booked airport, hotel and cruise-port rides across Los Angeles with licensed local chauffeurs.">
+<meta property="og:image" content="https://zenmilecabs.com/hero.jpg">
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
 (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2");
 script.src = 'https://emrldtp.com/NjIwMDM0.js?t=620034'; document.head.appendChild(script); })(); </script>
 <style>
+:root{--ink:#0b1320;--navy:#0f1c2e;--gold:#f5b301;--gold2:#ffcf4a;--mist:#eef2f7;--txt:#1b2430}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1b2430;background:#f6f7f9;line-height:1.55}
-header{background:#0f1c2e;color:#fff;padding:18px 6vw;display:flex;justify-content:space-between;align-items:center}
-.logo{font-weight:800;font-size:1.35rem;letter-spacing:.5px}.logo span{color:#f5b301}
-.hero{background:linear-gradient(135deg,#0f1c2e,#1f3a5f);color:#fff;padding:72px 6vw 64px}
-.hero h1{font-size:clamp(1.9rem,4.5vw,3rem);max-width:760px;line-height:1.15}
-.hero p{max-width:620px;margin:18px 0 28px;font-size:1.1rem;color:#d8e1ec}
-.btn{display:inline-block;background:#f5b301;color:#0f1c2e;font-weight:700;padding:14px 26px;border-radius:10px;text-decoration:none}
-.badge{display:inline-block;background:rgba(255,255,255,.12);padding:6px 12px;border-radius:20px;font-size:.85rem;margin-bottom:18px}
-section{padding:56px 6vw}
-h2{font-size:1.6rem;margin-bottom:22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.card{background:#fff;border-radius:14px;padding:22px;box-shadow:0 2px 10px rgba(15,28,46,.06)}
-.card h3{font-size:1.05rem;margin-bottom:6px}
-.steps .card b{display:inline-block;background:#0f1c2e;color:#f5b301;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;margin-bottom:10px}
-.note{background:#fff8e1;border-left:4px solid #f5b301;padding:16px 18px;border-radius:8px;max-width:760px}
-footer{background:#0f1c2e;color:#aeb9c7;padding:28px 6vw;font-size:.9rem}
-footer a{color:#f5b301}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--txt);background:#fff;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+/* nav */
+nav{position:absolute;top:0;left:0;right:0;z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px}
+.logo{font-weight:800;font-size:1.4rem;color:#fff;letter-spacing:.3px;text-decoration:none}
+.logo span{color:var(--gold)}
+.navlinks{display:flex;gap:26px;align-items:center}
+.navlinks a{color:#e6ecf4;text-decoration:none;font-size:.95rem}
+.navlinks a:hover{color:var(--gold)}
+@media(max-width:760px){.navlinks a.hide-m{display:none}}
+/* hero */
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;color:#fff;
+background:linear-gradient(90deg,rgba(6,12,22,.92) 0%,rgba(6,12,22,.72) 42%,rgba(6,12,22,.15) 100%),url(hero.jpg) center/cover no-repeat}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:110px;padding-bottom:70px;width:100%}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero{background:linear-gradient(180deg,rgba(6,12,22,.55) 0%,rgba(6,12,22,.80) 55%,rgba(6,12,22,.95) 100%),url(hero.jpg) 70% top/cover}.ticks{gap:8px 18px}.cta-row .btn{flex:1;text-align:center}}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(245,179,1,.14);border:1px solid rgba(245,179,1,.45);color:var(--gold2);padding:7px 14px;border-radius:30px;font-size:.85rem;font-weight:600;margin-bottom:20px}
+.hero h1{font-size:clamp(2.2rem,5.2vw,3.8rem);line-height:1.08;font-weight:800;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{font-size:1.15rem;color:#d6dfeb;max-width:560px;margin:20px 0 28px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--gold);color:var(--ink);font-weight:800;padding:15px 28px;border-radius:12px;text-decoration:none;border:0;cursor:pointer;font-size:1rem;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(245,179,1,.35)}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.ticks{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;font-size:.92rem;color:#cfd9e6}
+.ticks span::before{content:"✓";color:var(--gold);font-weight:900;margin-right:7px}
+/* quote card */
+.quote{background:rgba(255,255,255,.97);color:var(--txt);border-radius:18px;padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.quote h2{font-size:1.3rem;margin-bottom:4px}
+.quote small{color:#5b6777;display:block;margin-bottom:16px}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.f .full{grid-column:1/-1}
+label{font-size:.78rem;font-weight:700;color:#4a5566;text-transform:uppercase;letter-spacing:.4px;display:block;margin-bottom:4px}
+input,select{width:100%;padding:12px 13px;border:1.5px solid #d9e0e9;border-radius:10px;font-size:.98rem;font-family:inherit;background:#fff}
+input:focus,select:focus{outline:none;border-color:var(--gold)}
+.quote .btn{width:100%;margin-top:14px}
+.fine{font-size:.78rem;color:#6b7686;margin-top:10px;text-align:center}
+/* sections */
+section{padding:84px 0}
+.eyebrow{color:#b88600;font-weight:800;font-size:.82rem;letter-spacing:1.4px;text-transform:uppercase}
+h2.t{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.15;margin:8px 0 14px;color:var(--ink)}
+.sub{color:#556173;max-width:640px;font-size:1.05rem}
+.grid{display:grid;gap:22px;margin-top:40px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:#fff;border:1px solid #e7ecf2;border-radius:18px;padding:28px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(15,28,46,.10)}
+.ic{width:52px;height:52px;border-radius:14px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-size:1.5rem;margin-bottom:16px}
+.card h3{font-size:1.12rem;margin-bottom:6px;color:var(--ink)}
+.card p{color:#5b6777;font-size:.97rem}
+.mist{background:var(--mist)}
+/* why band */
+.band{background:var(--navy);color:#fff}
+.band h2.t{color:#fff}.band .sub{color:#c4cfdd}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;margin-top:44px}
+.why div b{display:block;font-size:1.05rem;margin:10px 0 4px}
+.why div p{color:#b9c5d4;font-size:.95rem}
+.why .num{font-size:2.2rem;font-weight:800;color:var(--gold)}
+/* steps */
+.step{position:relative;padding-top:56px}
+.step .n{position:absolute;top:22px;left:28px;font-size:.8rem;font-weight:800;color:#b88600;letter-spacing:1px}
+/* routes */
+.routes{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.routes span{background:#fff;border:1px solid #e1e7ef;padding:11px 18px;border-radius:40px;font-weight:600;font-size:.95rem}
+.routes span::before{content:"➜ ";color:var(--gold)}
+/* faq */
+details{background:#fff;border:1px solid #e7ecf2;border-radius:14px;padding:18px 22px;margin-top:12px}
+summary{font-weight:700;cursor:pointer;color:var(--ink);list-style:none}
+summary::after{content:"+";float:right;color:#b88600;font-weight:800}
+details[open] summary::after{content:"–"}
+details p{color:#5b6777;margin-top:10px}
+/* final cta */
+.final{background:linear-gradient(120deg,#0f1c2e,#1d3557);color:#fff;text-align:center;border-radius:26px;padding:60px 26px;margin:0 22px}
+.final h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin-bottom:12px}
+.final p{color:#c9d4e2;margin-bottom:26px}
+footer{padding:44px 0 30px;color:#6b7686;font-size:.88rem}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px}
+.disc{margin-top:18px;font-size:.8rem;color:#7d8796;max-width:820px}
+.sticky{position:fixed;bottom:16px;right:16px;z-index:9;display:none}
+@media(max-width:760px){.sticky{display:block}.f{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header><div class="logo">Zen<span>mile</span> Cabs</div><a class="btn" href="mailto:bhavanihere369@gmail.com?subject=Ride%20request">Request a ride</a></header>
-<div class="hero">
-<div class="badge">Launching in Los Angeles, early 2027</div>
-<h1>Calm, pre-booked rides to and from LAX.</h1>
-<p>Zenmile Cabs connects you with licensed, insured local car services for airport transfers, hotel runs and cruise-port trips across Los Angeles. Book ahead, know your driver, skip the surge.</p>
-<a class="btn" href="mailto:bhavanihere369@gmail.com?subject=Ride%20request">Request a ride</a>
+
+<nav><div class="wrap">
+<a class="logo" href="#">Zen<span>mile</span> Cabs</a>
+<div class="navlinks">
+<a class="hide-m" href="#services">Services</a>
+<a class="hide-m" href="#how">How it works</a>
+<a class="hide-m" href="#faq">FAQ</a>
+<a class="btn" href="#quote" style="padding:10px 18px">Get a quote</a>
+</div></div></nav>
+
+<header class="hero">
+<div class="wrap">
+<div>
+<div class="pill">★ Now taking pre-bookings · Los Angeles</div>
+<h1>Land at LAX.<br>Your ride is <em>already waiting.</em></h1>
+<p class="lead">Pre-booked, stress-free rides to and from LAX, Burbank and Long Beach, plus hotels and cruise ports. A licensed local chauffeur, a confirmed price before you travel, and no surge surprises.</p>
+<div class="cta-row">
+<a class="btn" href="#quote">Get my free quote</a>
+<a class="btn ghost" href="#how">How it works</a>
 </div>
-<section>
-<h2>Where we go</h2>
-<div class="grid">
-<div class="card"><h3>Airport transfers</h3><p>LAX, Burbank (BUR) and Long Beach (LGB), with pickups timed to your flight.</p></div>
-<div class="card"><h3>Hotels &amp; downtown</h3><p>Santa Monica, Beverly Hills, Hollywood, Downtown LA and Anaheim resort area.</p></div>
-<div class="card"><h3>Cruise ports</h3><p>San Pedro and Long Beach cruise terminals, with room for luggage.</p></div>
-<div class="card"><h3>Families &amp; groups</h3><p>Sedans, SUVs and vans for families and groups, child seats on request.</p></div>
+<div class="ticks"><span>Meet &amp; greet at arrivals</span><span>Flight-tracked pickups</span><span>All-in price confirmed upfront</span><span>Licensed &amp; insured partners</span></div>
+</div>
+
+<form class="quote" id="quote" onsubmit="return sendQuote(event)">
+<h2>Get a free quote</h2>
+<small>Takes 30 seconds. A licensed partner replies with your all-in price.</small>
+<div class="f">
+<div class="full"><label>Pickup</label><input id="from" required placeholder="e.g. LAX Terminal 4"></div>
+<div class="full"><label>Drop-off</label><input id="to" required placeholder="e.g. Hotel in Santa Monica"></div>
+<div><label>Date</label><input id="date" type="date" required></div>
+<div><label>Time</label><input id="time" type="time" required></div>
+<div><label>Flight no. (optional)</label><input id="flight" placeholder="e.g. AA 2401"></div>
+<div><label>Return trip?</label><select id="ret"><option>No, one way</option><option>Yes, add return</option></select></div>
+<div><label>Passengers</label><select id="pax"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5–6</option><option>7–14</option></select></div>
+<div><label>Vehicle</label><select id="veh"><option>Sedan</option><option selected>SUV</option><option>Van / Sprinter</option><option>Not sure</option></select></div>
+<div class="full"><label>Your name</label><input id="name" required placeholder="Full name"></div>
+<div class="full"><label>Phone or email</label><input id="contact" required placeholder="So your partner can confirm"></div>
+</div>
+<button class="btn" type="submit">Request my quote →</button>
+<div class="fine">Free, no obligation. You pay the car service directly only after you accept their price.</div>
+</form>
+</div>
+</header>
+
+<section id="services">
+<div class="wrap">
+<div class="eyebrow">Where we take you</div>
+<h2 class="t">Every LA trip that matters, booked ahead.</h2>
+<p class="sub">From a red-eye landing to a family cruise, we match you with a car service that fits the trip.</p>
+<div class="grid g4">
+<div class="card"><div class="ic">✈</div><h3>Airport transfers</h3><p>LAX, Burbank (BUR), Long Beach (LGB) and John Wayne (SNA). Pickups timed to your flight.</p></div>
+<div class="card"><div class="ic">🏨</div><h3>Hotels &amp; downtown</h3><p>Santa Monica, Beverly Hills, Hollywood, Downtown LA and the Anaheim resort area.</p></div>
+<div class="card"><div class="ic">⚓</div><h3>Cruise ports</h3><p>San Pedro and Long Beach terminals, with room for every suitcase.</p></div>
+<div class="card"><div class="ic">👨‍👩‍👧</div><h3>Families &amp; groups</h3><p>Sedans, SUVs and Sprinter vans. Child seats on request.</p></div>
+</div>
 </div>
 </section>
-<section class="steps" style="background:#fff">
-<h2>How it works</h2>
-<div class="grid">
-<div class="card"><b>1</b><h3>Tell us your trip</h3><p>Pickup, drop-off, date, time and passengers.</p></div>
-<div class="card"><b>2</b><h3>Get a confirmed quote</h3><p>A licensed partner car service confirms your all-in price.</p></div>
-<div class="card"><b>3</b><h3>Ride and relax</h3><p>Your chauffeur arrives on time. You pay your booking partner directly, at the price they confirm.</p></div>
+
+
+<section class="mist" style="padding:60px 0">
+<div class="wrap">
+<div class="eyebrow">Anything we should plan around?</div>
+<h2 class="t">Tell us. We'll match the right car.</h2>
+<div class="grid g4" style="margin-top:28px">
+<div class="card"><div class="ic">🧒</div><h3>Child seats</h3><p>Infant, toddler and booster seats on request.</p></div>
+<div class="card"><div class="ic">🧳</div><h3>Extra luggage</h3><p>Big suitcases, strollers, golf bags and surfboards.</p></div>
+<div class="card"><div class="ic">♿</div><h3>Accessible rides</h3><p>Ask for wheelchair-accessible vehicles when you book.</p></div>
+<div class="card"><div class="ic">🪧</div><h3>Name-sign pickup</h3><p>Your chauffeur meets you in arrivals with your name.</p></div>
+</div></div></section>
+<section class="band">
+<div class="wrap">
+<div class="eyebrow" style="color:var(--gold)">Why Zenmile</div>
+<h2 class="t">The calm way to start or end a trip.</h2>
+<p class="sub">No surge pricing at midnight. No cancelled ride after a long flight. Just a confirmed car, waiting for you.</p>
+<div class="why">
+<div><div class="num">01</div><b>Price before you ride</b><p>Your all-in fare is confirmed in writing before the trip. No meter, no surge.</p></div>
+<div><div class="num">02</div><b>Flight-aware pickups</b><p>Partners track your flight, so a delay doesn't cost you your ride.</p></div>
+<div><div class="num">03</div><b>Licensed chauffeurs</b><p>We only work with California-licensed (CPUC TCP), insured car services.</p></div>
+<div><div class="num">04</div><b>Know your driver</b><p>Your confirmation names your chauffeur and car service before you travel.</p></div>
+</div>
 </div>
 </section>
-<section>
-<div class="note"><strong>About Zenmile Cabs:</strong> Zenmile Cabs is a ride-booking referral service. Rides are operated, priced and charged by independent, California-licensed (CPUC TCP) car service partners. Zenmile Cabs does not operate vehicles.</div>
+
+<section id="how" class="mist">
+<div class="wrap">
+<div class="eyebrow">How it works</div>
+<h2 class="t">Three steps. Zero stress.</h2>
+<div class="grid g3">
+<div class="card step"><span class="n">STEP 1</span><h3>Tell us your trip</h3><p>Pickup, drop-off, date, time and how many of you are travelling.</p></div>
+<div class="card step"><span class="n">STEP 2</span><h3>Get a confirmed quote</h3><p>A licensed partner car service sends your all-in price. Accept it only if you're happy.</p></div>
+<div class="card step"><span class="n">STEP 3</span><h3>Ride and relax</h3><p>Your chauffeur arrives on time. You pay your booking partner directly, at the price they confirm.</p></div>
+</div>
+<div class="routes">
+<span>LAX → Santa Monica</span><span>LAX → Downtown LA</span><span>LAX → Disneyland / Anaheim</span><span>LAX → Beverly Hills</span><span>LAX → San Pedro cruise port</span><span>BUR → Hollywood</span><span>LGB → Long Beach port</span>
+</div>
+</div>
 </section>
-<footer>&copy; 2026 Zenmile Cabs &middot; <a href="mailto:bhavanihere369@gmail.com">bhavanihere369@gmail.com</a></footer>
+
+<section id="faq">
+<div class="wrap" style="max-width:860px">
+<div class="eyebrow">FAQ</div>
+<h2 class="t">Good to know</h2>
+<details><summary>How much does a ride cost?</summary><p>It depends on route, time and vehicle. Request a quote and a licensed partner confirms your all-in price before you book. There's no charge for a quote.</p></details>
+<details><summary>Who actually drives me?</summary><p>An independent, California-licensed (CPUC TCP) and insured car service. Zenmile Cabs doesn't operate vehicles; we connect you with trusted local partners.</p></details>
+<details><summary>What's included in the price?</summary><p>Your partner's quote is the all-in fare, including taxes, tolls and airport fees. Child seats or extra stops are confirmed upfront. Tipping is optional.</p></details>
+<details><summary>Where do I meet my driver?</summary><p>Your confirmation gives the exact meeting point and your chauffeur's contact number. At LAX, most pickups are at the arrivals level or the LAX-it area, as the airport allows.</p></details>
+<details><summary>How do I pay?</summary><p>You pay your booking partner directly, at the price they confirm. Zenmile Cabs never takes payment for rides.</p></details>
+<details><summary>What if my flight is late?</summary><p>Share your flight number when you book. Partners track arrivals and adjust pickup time.</p></details>
+<details><summary>How far ahead should I book?</summary><p>At least 24 hours ahead is best, especially for early-morning flights and holiday weekends.</p></details>
+</div>
+</section>
+
+<div class="final">
+<h2>Your LA ride, sorted before you land.</h2>
+<p>Free quote, licensed chauffeurs, price confirmed upfront.</p>
+<a class="btn" href="#quote">Get my free quote</a>
+</div>
+
+<footer><div class="wrap">
+<div class="row"><div><a class="logo" style="color:var(--ink)" href="#">Zen<span>mile</span> Cabs</a></div>
+<div>Questions? <a href="mailto:bhavanihere369@gmail.com">bhavanihere369@gmail.com</a></div></div>
+<p class="disc">Zenmile Cabs is a ride-booking referral service. Rides are operated, priced and charged by independent, California-licensed (CPUC TCP) car service partners. Zenmile Cabs does not operate vehicles. &copy; 2026 Zenmile Cabs.</p>
+</div></footer>
+
+<a class="btn sticky" href="#quote">Get a quote</a>
+
+<script>
+function sendQuote(e){e.preventDefault();
+var g=function(i){return document.getElementById(i).value};
+var body="Pickup: "+g('from')+"\nDrop-off: "+g('to')+"\nDate: "+g('date')+"\nTime: "+g('time')+"\nPassengers: "+g('pax')+"\nVehicle: "+g('veh')+"\nFlight: "+g('flight')+"\nReturn: "+g('ret')+"\nName: "+g('name')+"\nContact: "+g('contact');
+location.href="mailto:bhavanihere369@gmail.com?subject="+encodeURIComponent("Quote request: "+g('from')+" to "+g('to'))+"&body="+encodeURIComponent(body);
+return false;}
+</script>
 </body>
 </html>
