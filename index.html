@@ -146,6 +146,19 @@ tbody td.us::before{color:var(--goldtxt)}td span{margin-right:6px}
 .apts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.apts span{font-size:.8rem;font-weight:700;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:5px 11px;border-radius:8px}
 @media(max-width:1020px){.rgrid{grid-template-columns:repeat(2,1fr)}.egrid{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.rgrid{grid-template-columns:1fr 1fr;gap:12px}.rgrid .rimg{aspect-ratio:4/3}.rgrid .rbody{padding:11px 12px 13px}.rgrid .rbody h3{font-size:.9rem;line-height:1.3}.rgrid .rbody p,.rgrid .meta .go{display:none}.rgrid .meta{gap:8px;font-size:.78rem;margin-top:6px}.rgrid .meta svg{width:14px;height:14px}.apts{display:none}}
+
+/* 2026-12-23 design: mobile route cards as compact rows (thumbnail + full title, line, distance/time, arrow) */
+@media(max-width:640px){
+#routes .rgrid{grid-template-columns:1fr;gap:12px;margin-top:26px}
+#routes .route{flex-direction:row;align-items:stretch;border-radius:16px;min-height:112px}
+#routes .route .rimg{flex:0 0 112px;aspect-ratio:auto;height:auto}
+#routes .route .rbody{flex:1;min-width:0;padding:12px 14px 12px 14px;display:flex;flex-direction:column;justify-content:center}
+#routes .route .rbody h3{font-size:.98rem;line-height:1.25}
+#routes .route .rbody p{display:block;font-size:.82rem;line-height:1.35;margin:3px 0 8px;color:var(--muted)}
+#routes .route .meta{gap:12px;font-size:.8rem;margin-top:0}
+#routes .route .meta .go{display:flex;margin-left:auto;font-size:0}
+#routes .route .meta .go:after{content:"\2192";font-size:1.05rem;font-weight:800}
+}
 </style></head><body>
 <nav><div class="wrap"><a class="logo" href="/">Zen<span>mile</span> Cabs</a><div class="navlinks"><a class="hide-m" href="#vehicles">Vehicles</a><a class="hide-m" href="#routes">Routes</a><a class="hide-m" href="#compare">Why pre-book</a><a class="hide-m" href="/prom-limo-los-angeles/">Prom &amp; Events</a><a class="hide-m" href="#faq">FAQ</a><a class="btn" href="#quote">Get a quote</a></div></div></nav>
 <header class="hero"><div class="wrap"><div>
