@@ -160,6 +160,26 @@ tbody td.us::before{color:var(--goldtxt)}td span{margin-right:6px}
 #routes .route .meta .go:after{content:"\2192";font-size:1.05rem;font-weight:800}
 }
 </style></head><body>
+<!-- New Year banner (auto-hides after 2 Jan 2027 Pacific) -->
+<style>
+.nyb{display:none;position:relative;z-index:30;background:#0f1c2e;color:#fff;border-bottom:2px solid #f5b301;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.95rem;line-height:1.4}
+.nyb.nyb-show{display:block}
+.nyb-in{max-width:1180px;margin:0 auto;padding:9px 48px 9px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 16px;text-align:center}
+.nyb-msg b{color:#f5b301}
+.nyb-cta{display:inline-flex;align-items:center;background:#f5b301;color:#0b1320;font-weight:800;padding:6px 14px;border-radius:9px;text-decoration:none;white-space:nowrap}
+.nyb-cta:hover{filter:brightness(1.06)}
+.nyb-disc{flex-basis:100%;font-size:.72rem;color:#c4cfdd}
+.nyb-x{position:absolute;top:50%;right:10px;transform:translateY(-50%);width:32px;height:32px;border:0;border-radius:8px;background:transparent;color:#c4cfdd;font-size:1.3rem;line-height:1;cursor:pointer}
+.nyb-x:hover{background:rgba(255,255,255,.1);color:#fff}
+@media(max-width:640px){.nyb{font-size:.82rem}.nyb-in{padding:7px 40px 7px 12px;gap:5px 10px}.nyb-cta{padding:4px 11px;font-size:.8rem}.nyb-disc{font-size:.66rem}.nyb-x{right:4px}}
+</style>
+<div class="nyb" id="nyb" role="region" aria-label="New Year notice"><div class="nyb-in">
+<span class="nyb-msg">&#127878; <b>New Year&rsquo;s Eve rides sell out fast</b> &mdash; book your ride early.</span>
+<a class="nyb-cta" href="https://gettransfer.tpo.li/fr2LI7H1" target="_blank" rel="sponsored noopener">Get instant price &rarr;</a>
+<span class="nyb-disc">GetTransfer is our booking partner. We may earn a commission at no extra cost to you.</span>
+</div><button class="nyb-x" type="button" aria-label="Dismiss New Year notice">&times;</button></div>
+<script>(function(){var b=document.getElementById('nyb');if(!b)return;var END=Date.parse('2027-01-03T00:00:00-08:00'),K='zm_nyb_2027';var gone=false;try{gone=localStorage.getItem(K)==='1'}catch(e){}if(Date.now()>=END||gone){b.parentNode.removeChild(b);return}b.className+=' nyb-show';function nv(){return document.querySelector('nav')}function fit(){var n=nv();if(n&&b.parentNode)n.style.top=b.offsetHeight+'px'}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fit);else fit();window.addEventListener('load',fit);window.addEventListener('resize',fit);b.querySelector('.nyb-x').addEventListener('click',function(){try{localStorage.setItem(K,'1')}catch(e){}window.removeEventListener('resize',fit);b.parentNode.removeChild(b);var n=nv();if(n)n.style.top=''})})();</script>
+<!-- /New Year banner -->
 <nav><div class="wrap"><a class="logo" href="/">Zen<span>mile</span> Cabs</a><div class="navlinks"><a class="hide-m" href="#vehicles">Vehicles</a><a class="hide-m" href="#routes">Routes</a><a class="hide-m" href="#compare">Why pre-book</a><a class="hide-m" href="/prom-limo-los-angeles/">Prom &amp; Events</a><a class="hide-m" href="#faq">FAQ</a><a class="btn" href="#quote">Get a quote</a></div></div></nav>
 <header class="hero"><div class="wrap"><div>
 <div class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg> Los Angeles &middot; LAX &middot; BUR &middot; LGB</div>
